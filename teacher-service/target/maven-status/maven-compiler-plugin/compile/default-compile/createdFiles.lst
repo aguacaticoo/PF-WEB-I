@@ -1,0 +1,9 @@
+edu\nova\teacher\service\DocenteService.class
+edu\nova\teacher\service\AsignacionDocenteService.class
+edu\nova\teacher\model\Docente.class
+edu\nova\teacher\repository\DocenteRepository.class
+edu\nova\teacher\model\AsignacionDocente.class
+edu\nova\teacher\controller\AsignacionDocenteController.class
+edu\nova\teacher\controller\DocenteController.class
+edu\nova\teacher\TeacherServiceApplication.class
+edu\nova\teacher\repository\AsignacionDocenteRepository.class
